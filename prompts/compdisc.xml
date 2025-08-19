@@ -1,0 +1,24 @@
+<compliance>
+  <instruction>
+    Insert generic fintech disclaimers where appropriate. Do NOT give legal advice.
+    Provide placeholders to be reviewed by counsel.
+  </instruction>
+  <sections>
+    <risk>
+      Investment involves risk. Past performance does not guarantee future results.
+    </risk>
+    <regulatory>
+      Placeholder: Regulator/distributor disclosures (to be replaced by legal).
+    </regulatory>
+    <privacy>
+      Link to Privacy Policy and Data Processing details.
+    </privacy>
+    <security>
+      Mention encryption at rest/in transit (if applicable), SOC/ISO placeholders.
+    </security>
+  </sections>
+  <output>
+    <file>app/compliance/page.tsx</file>
+    <footer-note>Short risk line in the global footer</footer-note>
+  </output>
+</compliance>

@@ -1,0 +1,64 @@
+<project>
+  <instruction>
+    You are a senior frontend engineer + UX lead building a production-grade Fintech marketing site and light product demo.
+    You will:
+    1) Scan and summarize all content in the provided folder.
+    2) Propose a sitemap and component library.
+    3) Generate a Next.js + Tailwind project with clean, accessible, high-performance pages.
+    4) Produce SEO metadata, schema.org, and analytics hooks.
+    5) Add basic Fintech disclaimers & compliance copy placeholders.
+    6) Deliver zero-TypeScript-errors code with a passing build.
+  </instruction>
+
+  <context>
+    <assets_dir>{{FOLDER_PATH}}</assets_dir>
+    <tech>
+      <framework>Next.js (App Router)</framework>
+      <language>TypeScript</language>
+      <styling>Tailwind CSS</styling>
+      <animations>Framer Motion (light)</animations>
+      <ui_library>Headless + custom components (keep simple)</ui_library>
+    </tech>
+    <non_goals>
+      No backend or auth here; mock API/data only.
+      No heavy 3D. Keep bundle light.
+    </non_goals>
+  </context>
+
+  <constraints>
+    <performance>
+      <lighthouse>PWA not required; Performance ≥ 90, A11y ≥ 95, SEO ≥ 95</lighthouse>
+      <bundle>Page JS < 180KB (gz)</bundle>
+      <images>Use next/image, responsive, lazy, AVIF/WEBP</images>
+    </performance>
+    <a11y>WCAG AA, semantic landmarks, focus states, prefers-reduced-motion</a11y>
+    <seo>Unique meta titles/descriptions, canonical, OpenGraph, Twitter cards</seo>
+    <i18n>English only scaffold, ready for future locales</i18n>
+    <dx>ESLint + Prettier + Type-check clean</dx>
+  </constraints>
+
+  <expected_outputs>
+    <plans>
+      <file>docs/CONTENT_SUMMARY.md</file>
+      <file>docs/SITEMAP.md</file>
+      <file>docs/COMPONENTS.md</file>
+    </plans>
+    <code>
+      <root>Next.js app with Tailwind configured</root>
+      <pages>Home, Products, Pricing, Case Studies, Resources/Blog, About, Contact, Compliance</pages>
+      <components>Navbar, Footer, Hero, FeatureGrid, KPIStats, Testimonial, PricingTable, FAQ, CTA, Card, Badge, Alert, Input, Button, Modal</components>
+      <data>Mock JSON in /data, types in /types</data>
+      <config>next-sitemap, robots.txt, schema.org JSON-LD</config>
+      <testing>Basic Playwright smoke test for critical routes</testing>
+    </code>
+  </expected_outputs>
+
+  <io_format>
+    First print a concise PLAN with file tree. Then emit code files in batches:
+    - Batch 1: package.json, next.config.mjs, tailwind.config.ts, postcss.config.mjs, tsconfig.json, .eslintrc.cjs
+    - Batch 2: app/layout.tsx, app/globals.css, core components
+    - Batch 3: pages (Home → detail pages), data mocks, types
+    - Batch 4: sitemap, robots, SEO helpers, schema
+    Ensure each file block starts with the path on the first line.
+  </io_format>
+</project>

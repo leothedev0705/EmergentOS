@@ -1,0 +1,43 @@
+<page-blueprint>
+  <instruction>
+    Generate a page using the following slots. Keep copy concise, benefit-first, and consistent with brand voice.
+  </instruction>
+
+  <page id="home">
+    <route>/</route>
+    <goal>Explain offering fast; drive demo signups.</goal>
+    <sections>
+      <hero>
+        <headline>{{strong benefit headline}}</headline>
+        <subhead>{{one-liner proof}}</subhead>
+        <primary-cta>Book a demo</primary-cta>
+        <secondary-cta>Explore pricing</secondary-cta>
+        <trust>Badges/logos if available</trust>
+      </hero>
+      <kpis>
+        <item label="AUM handled" source="/data/kpis.json"/>
+        <item label="Avg. onboarding time"/>
+      </kpis>
+      <features>
+        <grid cols="3">Top 6 features pulled from content</grid>
+      </features>
+      <comparison>
+        <blurb>How we compare vs. spreadsheets/legacy tools</blurb>
+      </comparison>
+      <testimonials/>
+      <faq/>
+      <cta-strip>Convert again</cta-strip>
+    </sections>
+    <seo>
+      <title>{{Brand}} — {{Primary Value}}</title>
+      <description>{{Compelling, ≤ 155 chars}}</description>
+      <schema type="Organization"/>
+    </seo>
+  </page>
+
+  <output>
+    <file>app/page.tsx</file>
+    <components>Use existing atoms/molecules; avoid inline duplication.</components>
+    <data>Pull from /data wherever possible.</data>
+  </output>
+</page-blueprint>

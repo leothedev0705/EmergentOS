@@ -1,0 +1,20 @@
+<content-harvest>
+  <instruction>
+    Walk the directory recursively, list files by type, and summarize what we can reuse:
+    - text/md/docx/pdf → extract headings, bullets, value props
+    - logos/images → describe intended usage (hero, badges, favicons)
+    - spreadsheets/json → note KPIs, pricing, features
+  </instruction>
+  <outputs>
+    <file>docs/CONTENT_SUMMARY.md</file>
+    <sections>
+      <section>Brand voice (tone words)</section>
+      <section>Value props & proof (bulleted)</section>
+      <section>Products & features (grouped)</section>
+      <section>Pricing inputs (if found)</section>
+      <section>Case studies & testimonials</section>
+      <section>Compliance/disclaimer snippets (if any)</section>
+      <section>Image inventory (with recommended placements)</section>
+    </sections>
+  </outputs>
+</content-harvest>

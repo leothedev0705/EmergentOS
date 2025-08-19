@@ -1,0 +1,33 @@
+<component-kit>
+  <instruction>Create a minimal, reusable component library for fintech marketing.</instruction>
+  <tokens>
+    <radius>1.25rem</radius>
+    <shadow>soft-lg</shadow>
+    <spacing>8px grid</spacing>
+    <typography>
+      <display>text-4xl/semibold</display>
+      <h2>text-2xl/semibold</h2>
+      <body>text-base</body>
+      <muted>text-sm text-muted-foreground</muted>
+    </typography>
+  </tokens>
+  <atoms>
+    <button variants="primary,secondary,ghost,link"/>
+    <badge variants="neutral,success,warning,error"/>
+    <input types="text,email,number" withLabel="true"/>
+    <card withHeader="true" withFooter="true"/>
+  </atoms>
+  <molecules>
+    <navbar sticky="true" mobileMenu="sheet"/>
+    <footer columns="4"/>
+    <feature-card icon="slot" title="slot" copy="slot"/>
+    <pricing-table tiers="3" highlight="middle"/>
+    <faq accordion="true"/>
+    <kpi-stats items="3-6"/>
+    <testimonial author="slot" role="slot" text="slot" avatar="optional"/>
+  </molecules>
+  <output>
+    <dir>components/</dir>
+    <style>Tailwind only, no external UI lib; keep a11y</style>
+  </output>
+</component-kit>

@@ -1,0 +1,17 @@
+<quality>
+  <instruction>
+    Add scripts and minimal tests to ensure the site compiles, routes render, and a11y basics pass.
+  </instruction>
+  <checks>
+    <lint>eslint .</lint>
+    <types>tsc --noEmit</types>
+    <routes>Playwright: visit /, /pricing, /compliance and assert h1 present</routes>
+  </checks>
+  <output>
+    <files>
+      <file>package.json (scripts)</file>
+      <file>playwright.config.ts</file>
+      <file>tests/smoke.spec.ts</file>
+    </files>
+  </output>
+</quality>

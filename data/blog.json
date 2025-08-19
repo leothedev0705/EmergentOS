@@ -1,0 +1,50 @@
+[
+  {
+    "slug": "automating-client-outreach",
+    "title": "Automating Client Outreach: Beyond Birthday Emails",
+    "excerpt": "Learn how top advisors are using automation to create meaningful touchpoints throughout the client journey, from onboarding to annual reviews.",
+    "date": "2023-11-15",
+    "author": "Meera Patel",
+    "tags": ["Automation", "Client Relations", "Best Practices"]
+  },
+  {
+    "slug": "compliance-best-practices-2023",
+    "title": "Compliance Best Practices for Financial Advisors in 2023",
+    "excerpt": "Stay ahead of regulatory changes with these practical compliance strategies that protect your practice without creating administrative burden.",
+    "date": "2023-10-02",
+    "author": "Rajesh Kumar",
+    "tags": ["Compliance", "Regulation", "Risk Management"]
+  },
+  {
+    "slug": "identifying-investment-opportunities",
+    "title": "How to Identify Hidden Investment Opportunities in Your Existing Client Base",
+    "excerpt": "Discover how data-driven insights can help you spot clients with surplus income and recommend appropriate investment vehicles.",
+    "date": "2023-09-18",
+    "author": "Priya Sharma",
+    "tags": ["Investments", "Client Analysis", "Growth Strategies"]
+  },
+  {
+    "slug": "digital-onboarding-guide",
+    "title": "The Complete Guide to Digital Onboarding for Financial Advisors",
+    "excerpt": "Transform your client onboarding process with digital tools that reduce paperwork, eliminate errors, and create a premium client experience.",
+    "date": "2023-08-24",
+    "author": "Alex Rodriguez",
+    "tags": ["Onboarding", "Digital Transformation", "Client Experience"]
+  },
+  {
+    "slug": "scaling-advisory-practice",
+    "title": "Scaling Your Advisory Practice: Technology vs. Hiring",
+    "excerpt": "Explore the ROI of investing in technology solutions compared to growing your team, with real case studies from advisors who've tried both approaches.",
+    "date": "2023-07-10",
+    "author": "Vikram Singh",
+    "tags": ["Practice Management", "Scaling", "Technology ROI"]
+  },
+  {
+    "slug": "premium-payment-tracking",
+    "title": "Premium Payment Tracking: Preventing Policy Lapses and Protecting Client Assets",
+    "excerpt": "Learn how automated premium payment tracking can prevent policy lapses, protect client assets, and create opportunities for proactive service.",
+    "date": "2023-06-05",
+    "author": "Meera Patel",
+    "tags": ["Insurance", "Premium Payments", "Client Service"]
+  }
+]

@@ -1,0 +1,49 @@
+[
+  {
+    "tier": "Starter",
+    "priceMonthlyINR": 2499,
+    "priceAnnualINR": 23990,
+    "seats": 3,
+    "features": [
+      "Client CRM",
+      "Basic automations",
+      "Document storage",
+      "Email support"
+    ],
+    "cta": "Start 14-day trial",
+    "popular": false,
+    "savings": "20% savings with annual plan"
+  },
+  {
+    "tier": "Growth",
+    "priceMonthlyINR": 6999,
+    "priceAnnualINR": 67190,
+    "seats": 10,
+    "features": [
+      "Everything in Starter",
+      "Advanced automations",
+      "Insights dashboard",
+      "Premium reminders",
+      "Priority email support"
+    ],
+    "cta": "Start 14-day trial",
+    "popular": true,
+    "savings": "20% savings with annual plan"
+  },
+  {
+    "tier": "Enterprise",
+    "priceMonthlyINR": null,
+    "priceAnnualINR": null,
+    "seats": "Unlimited",
+    "features": [
+      "Everything in Growth",
+      "SSO & Role-based access",
+      "DPA & custom terms",
+      "Private SLAs",
+      "Dedicated CSM"
+    ],
+    "cta": "Talk to sales",
+    "popular": false,
+    "savings": "Custom pricing"
+  }
+]

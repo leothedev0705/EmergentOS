@@ -1,0 +1,24 @@
+[
+  {
+    "id": "mf-backoffice",
+    "title": "MF Back Office",
+    "description": "Automate imports, reconciliations, and folio hygiene for mutual fund operations."
+  },
+  {
+    "id": "client-portal",
+    "title": "Client Portal",
+    "description": "Branded web portal for clients to view portfolios, SIPs, and documents."
+  },
+  {
+    "id": "sip-tracking",
+    "title": "SIP Tracking",
+    "description": "Unified SIP inflows, mandates, and exception reports in one view."
+  },
+  {
+    "id": "reporting",
+    "title": "Reporting",
+    "description": "Modern statements, goal tracking, and compliance-ready exports."
+  }
+]
+
+

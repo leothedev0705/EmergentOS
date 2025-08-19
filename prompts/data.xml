@@ -1,0 +1,10 @@
+<data-models>
+  <instruction>
+    Generate TypeScript types and lightweight mock data files for:
+    KPIs, Pricing plans, Features, FAQs, Testimonials, Case studies.
+  </instruction>
+  <output>
+    <types>/types/*.ts</types>
+    <data>/data/*.json</data>
+  </output>
+</data-models>

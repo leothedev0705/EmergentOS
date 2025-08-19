@@ -1,0 +1,23 @@
+[
+  {
+    "slug": "wealth-advisory-onboarding",
+    "title": "How WealthFirst Cut Onboarding Time by 60%",
+    "problem": "WealthFirst was spending an average of 90 hours per client on onboarding, with manual KYC processes, fragmented document collection, and frequent back-and-forth with clients.",
+    "solution": "Implemented our automated onboarding workflow with digital KYC, document collection portal, and automated follow-ups. Integrated with their existing CRM for seamless data flow.",
+    "result": "Reduced onboarding time from 90 hours to just 36 hours per client. Eliminated NIGO errors by 95% and improved client satisfaction scores by 40%."
+  },
+  {
+    "slug": "ria-wallet-share-growth",
+    "title": "Capital Advisors Grows Wallet Share by 18%",
+    "problem": "Capital Advisors had a large client base but was missing opportunities for additional investments. Client outreach was reactive rather than proactive, leading to missed revenue.",
+    "solution": "Deployed our Surplus Income Insights and Client Timeline features to identify investment opportunities and trigger proactive outreach at key life events.",
+    "result": "Increased wallet share by 18% year-over-year, with 42% of existing clients adding new investment products. Client retention improved by 15%."
+  },
+  {
+    "slug": "independent-advisor-scaling",
+    "title": "Solo Advisor Scales to 3x Clients Without Adding Staff",
+    "problem": "Rajesh, an independent advisor, was maxed out at 40 clients and couldn't grow his practice without hiring staff, which would cut into his margins significantly.",
+    "solution": "Implemented our full platform with focus on automations for client communications, premium payment reminders, and document management.",
+    "result": "Now manages 120+ clients single-handedly, with 90% of routine communications automated. Revenue increased 2.5x while keeping overhead costs flat."
+  }
+]

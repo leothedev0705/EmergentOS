@@ -1,0 +1,38 @@
+[
+  {
+    "id": "advisor-crm",
+    "title": "Industry-leading CRM",
+    "description": "Designed specifically for financial brokers with unified view of clients, tasks, and compliance notes.",
+    "icon": "advisor-crm"
+  },
+  {
+    "id": "client-relations",
+    "title": "Personalized Client Relations",
+    "description": "Greetings on special occasions like birthdays and anniversaries, plus premium payment reminders.",
+    "icon": "greetings"
+  },
+  {
+    "id": "missing-premiums",
+    "title": "Missing Premium Tracking",
+    "description": "Automatically track and flag missing premium payments to prevent policy lapses.",
+    "icon": "missing-premiums"
+  },
+  {
+    "id": "surplus-income",
+    "title": "Surplus Income Insights",
+    "description": "Identify clients with surplus income who are not investing enough to maximize returns.",
+    "icon": "surplus-income"
+  },
+  {
+    "id": "client-timeline",
+    "title": "Client Timeline Management",
+    "description": "Record significant life events and highlight new opportunities for investments and benefits.",
+    "icon": "client-timeline"
+  },
+  {
+    "id": "files",
+    "title": "Files & Notes",
+    "description": "Centralized document storage and note-taking to keep all client information in one place.",
+    "icon": "files"
+  }
+]

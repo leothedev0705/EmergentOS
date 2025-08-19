@@ -1,0 +1,157 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;700;800&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+  /* Premium Fintech Theme */
+  --ink: #0A1D3A;
+  --muted: #6B7A90;
+  --primary: #0B5DDD;
+  --accent: #12B886;
+  --bg: #F6F8FC;
+  --surface: #FFFFFF;
+  --tint: #EEF4FF;
+  --border: #E5EAF2;
+  
+  /* Animation */
+  --animate-duration: 0.6s;
+  --animate-timing: cubic-bezier(0.22, 0.61, 0.36, 1);
+}
+
+* { @apply box-border; }
+html, body { @apply h-full; }
+
+/* Links: no underline by default */
+a { @apply text-primary hover:text-blue-700 no-underline; }
+
+/* Typography */
+h1 { @apply font-jakarta text-display-sm md:text-display font-extrabold tracking-tight text-ink; }
+h2 { @apply font-jakarta text-3xl md:text-4xl font-bold tracking-tight text-ink; }
+h3 { @apply font-jakarta text-xl md:text-2xl font-bold text-ink; }
+p { @apply text-base leading-7 text-muted; }
+.text-balance { text-wrap: balance; }
+
+/* Focus */
+:focus-visible { @apply outline-none ring-2 ring-primary ring-offset-2; }
+
+/* Gradient helpers */
+.bg-gradient-brand {
+  background-image:
+    radial-gradient(800px 400px at 70% -10%, rgba(11,93,221,0.15), transparent 70%),
+    radial-gradient(600px 400px at 30% -5%, rgba(18,184,134,0.1), transparent 70%),
+    linear-gradient(180deg, #ffffff 0%, var(--bg) 100%);
+}
+
+.bg-gradient-accent {
+  background-image:
+    radial-gradient(600px 200px at 10% 0%, rgba(18,184,134,0.12), transparent 70%),
+    radial-gradient(600px 200px at 90% 0%, rgba(11,93,221,0.1), transparent 70%),
+    linear-gradient(180deg, var(--bg) 0%, #E6F4FF 100%);
+}
+
+.bg-gradient-primary {
+  @apply bg-gradient-to-r from-primary to-accent text-white;
+}
+
+/* Premium dark hero with mesh gradients */
+.bg-hero-dark {
+  background:
+    radial-gradient(1200px 400px at 80% -10%, rgba(11,93,221,0.25), transparent 60%),
+    radial-gradient(800px 300px at 10% -5%, rgba(18,184,134,0.18), transparent 60%),
+    linear-gradient(180deg, #0d1220 0%, #0a1324 60%, #0f172a 100%);
+}
+
+/* Glass card helper for dark sections */
+.glass-card { @apply rounded-2xl border border-white/10 bg-white/5 backdrop-blur shadow-soft-lg; }
+
+/* Sections */
+.section-py { @apply py-16 md:py-24; }
+
+/* Base styles */
+@layer base {
+  body { 
+    @apply bg-bg text-ink font-inter antialiased;
+  }
+  
+  /* Container class for consistent padding */
+  .container {
+    @apply mx-auto px-4 sm:px-6 lg:px-8 max-w-7xl;
+  }
+  
+  /* Font classes */
+  .font-inter {
+    font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  }
+  
+  .font-jakarta {
+    font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+  }
+}
+
+/* Components */
+@layer components {
+  /* Card styles */
+  .card {
+    @apply rounded-2xl bg-surface border border-border p-6 shadow-soft-lg transition-all;
+  }
+  
+  .card-hover {
+    @apply hover:shadow-soft-xl hover:-translate-y-0.5;
+  }
+  
+  /* Button styles */
+  .btn {
+    @apply inline-flex items-center justify-center rounded-xl px-5 py-2.5 text-sm font-medium transition-colors focus:outline-none focus:ring-2 focus:ring-primary focus:ring-offset-2 disabled:opacity-50;
+  }
+  
+  .btn-primary {
+    @apply bg-gradient-primary hover:brightness-105 text-white shadow-soft-lg;
+  }
+  
+  .btn-secondary {
+    @apply bg-white text-primary border border-border hover:bg-tint;
+  }
+  
+  .btn-outline {
+    @apply bg-transparent border border-border text-ink hover:bg-tint;
+  }
+  
+  /* Badge styles */
+  .badge {
+    @apply inline-flex items-center rounded-full px-2.5 py-0.5 text-xs font-medium;
+  }
+  
+  .badge-primary {
+    @apply bg-primary/10 text-primary;
+  }
+  
+  .badge-accent {
+    @apply bg-accent/10 text-accent;
+  }
+}
+
+/* Animations */
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(16px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-fade-up {
+  animation: fadeInUp var(--animate-duration) var(--animate-timing);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-fade-up {
+    animation: none;
+  }
+}

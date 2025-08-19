@@ -1,0 +1,11 @@
+<sitemap>
+  <instruction>
+    Propose a sitemap that matches the content summary and typical Fintech needs.
+    Map each page to target audience, primary CTA, and KPIs.
+  </instruction>
+  <constraints>
+    <nav>Max 6 items in top nav; surface the most valuable flows.</nav>
+    <urls>Use kebab-case, short paths, canonical URLs.</urls>
+  </constraints>
+  <output_format>Markdown table in docs/SITEMAP.md</output_format>
+</sitemap>

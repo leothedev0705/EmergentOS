@@ -1,0 +1,15 @@
+<seo-analytics>
+  <instruction>
+    Add per-page metadata, canonical tags, OpenGraph/Twitter, and basic schema.org.
+    Wire a single analytics hook with a generic provider interface (e.g., window.dataLayer).
+  </instruction>
+  <output>
+    <files>
+      <file>app/layout.tsx</file>
+      <file>app/robots.txt</file>
+      <file>app/sitemap.ts</file>
+      <file>lib/seo.ts</file>
+      <file>components/Analytics.tsx</file>
+    </files>
+  </output>
+</seo-analytics>

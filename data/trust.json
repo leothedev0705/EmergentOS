@@ -1,0 +1,7 @@
+[
+  { "label": "99.95% Uptime", "icon": "activity" },
+  { "label": "Encryption at rest & transit", "icon": "lock" },
+  { "label": "Role-based access", "icon": "shield" }
+]
+
+
