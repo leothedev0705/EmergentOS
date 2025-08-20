@@ -36,3 +36,18 @@ export function FormMessage({ children }: { children?: React.ReactNode }) {
   if (!children) return null;
   return <p className="text-sm text-red-600">{children}</p>;
 }
+
+export const Textarea = React.forwardRef<
+  HTMLTextAreaElement,
+  React.TextareaHTMLAttributes<HTMLTextAreaElement>
+>(({ className, ...props }, ref) => (
+  <textarea
+    ref={ref}
+    className={cn(
+      'mt-1 w-full min-h-[100px] rounded-xl border px-3 py-2 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary',
+      className,
+    )}
+    {...props}
+  />
+));
+Textarea.displayName = 'Textarea';

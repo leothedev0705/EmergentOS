@@ -1,50 +1,74 @@
 [
   {
-    "slug": "automating-client-outreach",
-    "title": "Automating Client Outreach: Beyond Birthday Emails",
-    "excerpt": "Learn how top advisors are using automation to create meaningful touchpoints throughout the client journey, from onboarding to annual reviews.",
-    "date": "2023-11-15",
-    "author": "Meera Patel",
-    "tags": ["Automation", "Client Relations", "Best Practices"]
+    "slug": "advisory-playbook",
+    "title": "Advisory Playbook: Comprehensive Guide for Financial Advisors",
+    "excerpt": "A complete resource for financial advisors covering client acquisition strategies, retention best practices, and growth tactics to build a thriving advisory business.",
+    "date": "2024-01-15",
+    "author": "Sarah Johnson",
+    "tags": ["Financial Advisory", "Client Acquisition", "Practice Management"]
   },
   {
-    "slug": "compliance-best-practices-2023",
-    "title": "Compliance Best Practices for Financial Advisors in 2023",
-    "excerpt": "Stay ahead of regulatory changes with these practical compliance strategies that protect your practice without creating administrative burden.",
-    "date": "2023-10-02",
-    "author": "Rajesh Kumar",
+    "slug": "compliance-framework",
+    "title": "Compliance Framework for Modern Financial Advisory Practices",
+    "excerpt": "Navigate complex regulatory requirements with our comprehensive compliance framework designed specifically for today's financial advisory landscape.",
+    "date": "2024-02-20",
+    "author": "Michael Chen",
     "tags": ["Compliance", "Regulation", "Risk Management"]
   },
   {
-    "slug": "identifying-investment-opportunities",
-    "title": "How to Identify Hidden Investment Opportunities in Your Existing Client Base",
-    "excerpt": "Discover how data-driven insights can help you spot clients with surplus income and recommend appropriate investment vehicles.",
-    "date": "2023-09-18",
-    "author": "Priya Sharma",
-    "tags": ["Investments", "Client Analysis", "Growth Strategies"]
+    "slug": "api-documentation",
+    "title": "API Documentation: Integration Guide for Developers",
+    "excerpt": "Complete technical documentation for developers looking to integrate with our platform, including authentication methods, endpoint references, and implementation examples.",
+    "date": "2024-03-05",
+    "author": "Aisha Patel",
+    "tags": ["API", "Development", "Integration"]
   },
   {
-    "slug": "digital-onboarding-guide",
-    "title": "The Complete Guide to Digital Onboarding for Financial Advisors",
-    "excerpt": "Transform your client onboarding process with digital tools that reduce paperwork, eliminate errors, and create a premium client experience.",
-    "date": "2023-08-24",
+    "slug": "digital-transformation-guide",
+    "title": "Complete Guide to Digital Transformation for Modern Businesses",
+    "excerpt": "Explore how digital transformation strategies can enhance business operations with scalable, integrated solutions that work across departments without compromising efficiency.",
+    "date": "2023-12-10",
     "author": "Alex Rodriguez",
-    "tags": ["Onboarding", "Digital Transformation", "Client Experience"]
+    "tags": ["Digital Transformation", "Business Strategy", "Innovation"]
   },
   {
-    "slug": "scaling-advisory-practice",
-    "title": "Scaling Your Advisory Practice: Technology vs. Hiring",
-    "excerpt": "Explore the ROI of investing in technology solutions compared to growing your team, with real case studies from advisors who've tried both approaches.",
-    "date": "2023-07-10",
-    "author": "Vikram Singh",
-    "tags": ["Practice Management", "Scaling", "Technology ROI"]
-  },
-  {
-    "slug": "premium-payment-tracking",
-    "title": "Premium Payment Tracking: Preventing Policy Lapses and Protecting Client Assets",
-    "excerpt": "Learn how automated premium payment tracking can prevent policy lapses, protect client assets, and create opportunities for proactive service.",
-    "date": "2023-06-05",
+    "slug": "business-case-studies",
+    "title": "Strategic Business Case Studies: Real-World Impact Analysis",
+    "excerpt": "Discover how companies like Starbucks, Zara, and Airbnb have leveraged innovative strategies to improve customer engagement and simplify complex business challenges.",
+    "date": "2023-11-22",
     "author": "Meera Patel",
-    "tags": ["Insurance", "Premium Payments", "Client Service"]
+    "tags": ["Case Studies", "Business Strategy", "ROI Analysis"]
+  },
+  {
+    "slug": "agile-methodology-guide",
+    "title": "Agile Methodology: From Theory to Implementation",
+    "excerpt": "A comprehensive guide to implementing agile methodologies, covering the entire process from initial planning to final deployment in your organization.",
+    "date": "2023-10-15",
+    "author": "Priya Sharma",
+    "tags": ["Agile", "Project Management", "Business Efficiency"]
+  },
+  {
+    "slug": "ai-business-applications",
+    "title": "Innovative AI Applications for Modern Enterprises",
+    "excerpt": "Explore various applications of artificial intelligence including customer service automation, predictive analytics, supply chain optimization, and financial forecasting.",
+    "date": "2023-09-30",
+    "author": "Vikram Singh",
+    "tags": ["Artificial Intelligence", "Business Applications", "Innovation"]
+  },
+  {
+    "slug": "data-analytics-platform-guide",
+    "title": "Data Analytics Platforms: A Comprehensive Resource for Business Leaders",
+    "excerpt": "Learn how to leverage modern data analytics platforms for accessing actionable insights, tools for visualization and reporting, and integrations with popular business intelligence tools.",
+    "date": "2023-08-18",
+    "author": "Rajesh Kumar",
+    "tags": ["Data Analytics", "Business Intelligence", "Decision Making"]
+  },
+  {
+    "slug": "cloud-infrastructure-optimization",
+    "title": "Optimizing Cloud Infrastructure for Enterprise Performance",
+    "excerpt": "Technical guide to optimizing cloud infrastructure for enterprise applications, including cost reduction strategies, performance enhancements, and best practices for implementation.",
+    "date": "2023-07-25",
+    "author": "Alex Rodriguez",
+    "tags": ["Cloud Computing", "Infrastructure", "Optimization"]
   }
 ]

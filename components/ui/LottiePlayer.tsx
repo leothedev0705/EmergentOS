@@ -2,7 +2,6 @@
 
 import { useEffect, useRef, useState } from 'react';
 import Lottie from 'lottie-react';
-import { useInView } from 'framer-motion';
 import { useReducedMotion } from 'framer-motion';
 import { cn } from '@/lib/cn';
 
@@ -30,7 +29,6 @@ export function LottiePlayer({
   onLoopComplete,
 }: LottiePlayerProps) {
   const ref = useRef<HTMLDivElement>(null);
-  const isInView = useInView(ref, { once: false, amount: 0.3 });
   const prefersReducedMotion = useReducedMotion();
   const [animationData, setAnimationData] = useState<object | null>(json || null);
   
@@ -59,7 +57,7 @@ export function LottiePlayer({
   }, [src, json]);
   
   // Handle reduced motion preference
-  const shouldPlay = autoplay && isInView && !prefersReducedMotion;
+  const shouldPlay = autoplay && !prefersReducedMotion;
   
   if (!animationData) {
     return <div className={cn("flex items-center justify-center", className)} ref={ref} />;

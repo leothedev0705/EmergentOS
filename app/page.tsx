@@ -57,10 +57,10 @@ export default function HomePage() {
               </div>
             </div>
             
-            <div className="hidden lg:block">
+            <div className="flex justify-center lg:block">
               <LottiePlayer 
                 json={AssistantBot as unknown as object} 
-                className="h-96 w-full"
+                className="h-64 w-64 sm:h-72 sm:w-72 md:h-80 md:w-80 lg:h-96 lg:w-full"
               />
             </div>
           </div>
@@ -164,7 +164,7 @@ export default function HomePage() {
             <div className="absolute inset-0 bg-gradient-to-r from-primary/5 to-accent/5 opacity-30 blur-xl" />
             <LottiePlayer 
               json={CRM as unknown as object} 
-              className="relative h-64 w-64"
+              className="relative h-48 w-48 sm:h-56 sm:w-56 md:h-64 md:w-64"
             />
           </div>
         </div>
@@ -243,7 +243,7 @@ export default function HomePage() {
             <div className="mt-4 flex justify-center">
               <LottiePlayer 
                 json={Finance as unknown as object} 
-                className="h-16 w-16 opacity-70"
+                className="h-16 w-16 sm:h-20 sm:w-20 md:h-24 md:w-24 opacity-70"
               />
             </div>
           </div>

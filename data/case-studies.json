@@ -1,23 +1,37 @@
 [
   {
-    "slug": "wealth-advisory-onboarding",
-    "title": "How WealthFirst Cut Onboarding Time by 60%",
-    "problem": "WealthFirst was spending an average of 90 hours per client on onboarding, with manual KYC processes, fragmented document collection, and frequent back-and-forth with clients.",
-    "solution": "Implemented our automated onboarding workflow with digital KYC, document collection portal, and automated follow-ups. Integrated with their existing CRM for seamless data flow.",
-    "result": "Reduced onboarding time from 90 hours to just 36 hours per client. Eliminated NIGO errors by 95% and improved client satisfaction scores by 40%."
+    "slug": "zara-adaptive-strategies",
+    "title": "How Zara Revolutionized Fast Fashion with Adaptive Strategies",
+    "problem": "Zara faced intense competition in the fast fashion industry with traditional retailers struggling to keep pace with rapidly changing consumer preferences and trends.",
+    "solution": "Implemented a fast-response supply chain model with minimal inventory, local production capabilities, and real-time data analysis to identify and respond to emerging fashion trends within weeks rather than months.",
+    "result": "Achieved industry-leading time-to-market of just 2-3 weeks compared to industry average of 6 months. Increased inventory turnover by 40% while reducing waste and maintaining higher profit margins than competitors."
   },
   {
-    "slug": "ria-wallet-share-growth",
-    "title": "Capital Advisors Grows Wallet Share by 18%",
-    "problem": "Capital Advisors had a large client base but was missing opportunities for additional investments. Client outreach was reactive rather than proactive, leading to missed revenue.",
-    "solution": "Deployed our Surplus Income Insights and Client Timeline features to identify investment opportunities and trigger proactive outreach at key life events.",
-    "result": "Increased wallet share by 18% year-over-year, with 42% of existing clients adding new investment products. Client retention improved by 15%."
+    "slug": "starbucks-digital-transformation",
+    "title": "Starbucks' Digital Transformation Journey",
+    "problem": "Starbucks needed to address declining store traffic and evolving consumer expectations in an increasingly digital marketplace while maintaining their premium brand experience.",
+    "solution": "Developed a comprehensive digital ecosystem including a mobile app with integrated loyalty program, personalized marketing, mobile ordering, and payment capabilities backed by advanced data analytics.",
+    "result": "Mobile transactions now account for over 25% of all U.S. orders. The Starbucks Rewards program has over 24 million active members, driving increased visit frequency and average order value. Customer satisfaction scores increased by 20%."
   },
   {
-    "slug": "independent-advisor-scaling",
-    "title": "Solo Advisor Scales to 3x Clients Without Adding Staff",
-    "problem": "Rajesh, an independent advisor, was maxed out at 40 clients and couldn't grow his practice without hiring staff, which would cut into his margins significantly.",
-    "solution": "Implemented our full platform with focus on automations for client communications, premium payment reminders, and document management.",
-    "result": "Now manages 120+ clients single-handedly, with 90% of routine communications automated. Revenue increased 2.5x while keeping overhead costs flat."
+    "slug": "airbnb-hospitality-disruption",
+    "title": "Airbnb's Disruption of the Traditional Hospitality Industry",
+    "problem": "Airbnb identified a gap in the hospitality market where travelers sought more authentic, unique, and affordable accommodations than traditional hotels could provide.",
+    "solution": "Created a peer-to-peer marketplace platform that connected travelers with local hosts offering unique accommodations, focusing on trust-building features, seamless user experience, and community engagement.",
+    "result": "Grew to over 7 million listings worldwide in more than 100,000 cities. Achieved a valuation exceeding many traditional hotel chains combined while operating with a fraction of the physical assets and staff."
+  },
+  {
+    "slug": "tesla-direct-sales-model",
+    "title": "Tesla's Revolutionary Direct-to-Consumer Sales Model",
+    "problem": "Tesla faced resistance from the established automotive dealer network and needed a way to educate consumers about electric vehicles while maintaining control over the customer experience.",
+    "solution": "Bypassed traditional dealership models by establishing company-owned showrooms in high-traffic retail locations and implementing an online-first sales approach with transparent pricing and no-haggle policies.",
+    "result": "Achieved the highest customer satisfaction scores in the automotive industry at 90%. Reduced sales costs by approximately 30% compared to traditional dealership models while maintaining higher margins and collecting valuable direct customer data."
+  },
+  {
+    "slug": "spotify-personalization-engine",
+    "title": "Spotify's Data-Driven Personalization Engine",
+    "problem": "Spotify needed to differentiate itself in the crowded music streaming market where competitors had similar music libraries and pricing models.",
+    "solution": "Developed sophisticated recommendation algorithms and personalization features like Discover Weekly and Daily Mix playlists that leverage machine learning to analyze listening patterns across 100+ million users.",
+    "result": "Achieved market leadership with over 456 million active users and 195 million subscribers. Users who receive personalized recommendations stream 60% more music and show 20% higher retention rates. The company's personalization features are consistently cited as the top reason for choosing Spotify over competitors."
   }
 ]
